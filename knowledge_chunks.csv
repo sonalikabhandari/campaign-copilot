@@ -1,0 +1,134 @@
+﻿chunk_id,doc_id,doc_title,doc_type,section_title,text,word_count,source_url,version,updated
+D1.1,D1,What to do when ROAS drops,Playbook,Where to start when ROAS drops,"ROAS is revenue divided by spend. If ROAS drops while spend stays the same, revenue has fallen. Work through the checks in this order, and stop to investigate when one shows a clear change:
+
+1. Is the data complete? (D1.2)
+2. Did ads get more expensive to show? (D1.3)
+3. Are fewer people clicking? (D1.4)
+4. Are fewer clicks turning into conversions? (D1.5)
+5. Is each conversion worth less? (D1.6)
+6. Did spend move between audiences? (D1.7)
+
+Check the data first, because a tracking or loading problem can look exactly like a real drop. Compare two periods of equal length. If the drop is recent, use a short window such as 14 days, because a long window can hide it.",120,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.2,D1,What to do when ROAS drops,Playbook,Check for tracking and data problems first,"Before changing anything, confirm that the drop is real. Warning signs of a data problem:
+
+- Conversions fall to zero for one or more days while clicks stay normal.
+- Revenue is blank on days that still have conversions.
+- There are more clicks than impressions.
+- Every audience, device and ad drops on the same day.
+
+If you see one of these, ask the person who owns tracking to check it. Leave the affected days out and compare again. Do not pause ads or move budget based on incomplete data.",91,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.3,D1,What to do when ROAS drops,Playbook,Ads got more expensive to show,"Signs: spend is steady, impressions are down, and the cost per 1,000 impressions is up. Click rate and conversion rate are about the same.
+
+This is often associated with more competition for the same audience, for example during a holiday season.
+
+What to consider: wait if the rise looks seasonal, test a broader audience, or review whether budget would work better elsewhere (see D3). Risk: a broader audience may convert less well.",72,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.4,D1,What to do when ROAS drops,Playbook,Fewer people are clicking,"Signs: impressions are steady or up, but click rate (CTR) is down.
+
+Check each ad separately. If one ad dropped and the others held steady, that ad is the likely contributor, and creative fatigue is a common reason (see D2). If every ad dropped, look at the audience instead.
+
+What to consider: refresh or pause the weak ad, and test a new version against the current best ad. Risk: pausing an ad too early can remove one that still brings in sales.",82,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.5,D1,What to do when ROAS drops,Playbook,Clicks are steady but conversions fell,"Signs: clicks and CTR are normal or up, but conversion rate is down. The problem is likely after the click, not in the ad.
+
+Where to look:
+
+- Device: if only mobile dropped, test the mobile page and checkout on a real phone.
+- Landing page: check for slow loading, broken forms and recent changes.
+- Traffic quality: if clicks rose while conversions fell, the ad may be attracting people who are unlikely to buy.
+- Tracking: if conversions are exactly zero, go back to D1.2.
+
+What to consider: fix the page or checkout before changing the campaign. Do not raise the budget until conversion rate recovers.",107,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.6,D1,What to do when ROAS drops,Playbook,Each conversion is worth less,"Signs: the number of conversions is steady, but revenue per conversion is down.
+
+Check for a recent discount, a change in the products being promoted, or customers buying cheaper items.
+
+What to consider: review the offer with the team that owns pricing, or test promoting higher-value products. Risk: ending a discount may reduce the number of conversions.",57,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.7,D1,What to do when ROAS drops,Playbook,Spend moved between audiences,"Signs: ROAS within each audience is about the same, but the overall ROAS is down. A larger share of spend is going to an audience with lower ROAS, such as Prospecting instead of Retargeting.
+
+First ask whether the move was planned. Prospecting usually has lower ROAS because it reaches new people, and some teams accept that in order to grow.
+
+What to consider: if it was not planned, review the split between audiences (see D3). Risk: Retargeting reaches a limited group, so moving too much money there can raise costs.",90,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D1.8,D1,What to do when ROAS drops,Playbook,When the cause is unclear,"If more than one check shows a change, list each one as a likely contributor. If the evidence is weak or the campaign has only a few days of data, do not make a firm change. Run a small test or wait for more data (see D4). Budget changes must follow the approval rules in D6.",56,https://app.notion.com/p/444696ea068b8170a35ef2775e219409,0.1,2026-12-28
+D2.1,D2,Signs of creative fatigue,Playbook,What creative fatigue is,"Creative fatigue happens when the same people have seen an ad so often that they stop noticing it. The ad itself hasn't changed, but fewer people click on it. It is more likely when an ad has run for a long time or is shown to a small audience, such as Retargeting.",52,https://app.notion.com/p/444696ea068b815ca74ff0114970af06,0.1,2026-12-28
+D2.2,D2,Signs of creative fatigue,Playbook,Signs to look for,"The main sign is a click rate (CTR) that keeps falling on the same ad over two or more weeks, while impressions stay steady or rise. A CTR that has fallen for three weeks on the same ad suggests creative fatigue.
+
+Other signs that often appear with it:
+
+- Cost per click (CPC) goes up, because the same spend brings fewer clicks.
+- Conversion rate stays about the same, because the people who do click still buy.
+
+One bad day is not fatigue. Look for a drop that lasts.",89,https://app.notion.com/p/444696ea068b815ca74ff0114970af06,0.1,2026-12-28
+D2.3,D2,Signs of creative fatigue,Playbook,How to check that it is the ad,"Compare the ad with the other ads in the same campaign over the same dates.
+
+- Only one ad dropped: that ad is the likely contributor.
+- Every ad dropped: fatigue is less likely. Check for data problems, higher ad costs or a change in audience (see D1).
+- Only one audience dropped: that audience may have seen the ad too often.
+
+If the campaign has only one ad, there is nothing to compare it with, so treat fatigue as a possibility and not a finding.",86,https://app.notion.com/p/444696ea068b815ca74ff0114970af06,0.1,2026-12-28
+D2.4,D2,Signs of creative fatigue,Playbook,"What to consider, and the risks","- Refresh the ad: change the image, headline or opening seconds and keep the offer. This is a good first step when the ad used to perform well.
+- Test a new ad: run it against the current best ad (see D4). This is the safest choice when you aren't sure.
+- Pause the ad: consider this only when the drop has lasted at least two weeks and another ad in the campaign is performing well.
+
+Risks: pausing the only working ad can stop sales, and a new ad may perform worse at first. Pausing needs approval under D6.",99,https://app.notion.com/p/444696ea068b815ca74ff0114970af06,0.1,2026-12-28
+D3.1,D3,When to move budget,Playbook,When moving budget makes sense,"Consider moving budget from one campaign to another when all of these are true:
+
+- The data is complete, with no tracking problem (see D1.2).
+- One campaign has had clearly higher ROAS than the other for at least 14 days.
+- Both campaigns have the same goal. Do not compare a traffic campaign with a sales campaign on ROAS alone.
+- The stronger campaign has room to grow, meaning its costs have not been rising as it spends more.",80,https://app.notion.com/p/444696ea068b819faf32e83e2fd48594,0.1,2026-12-28
+D3.2,D3,When to move budget,Playbook,When to wait,"Do not move budget yet when:
+
+- The drop may be a data or tracking problem.
+- The cause is on the website, such as a slow or broken mobile checkout. Fix that first.
+- The campaign has less than 14 days of data.
+- A test is still running, because a budget change would spoil the result.
+- Higher costs look seasonal and are likely to pass.",68,https://app.notion.com/p/444696ea068b819faf32e83e2fd48594,0.1,2026-12-28
+D3.3,D3,When to move budget,Playbook,How to move it safely,"Move budget in small steps of up to 10%, then wait at least 7 days and check again before the next step. Change one thing at a time, so you can tell what made the difference.
+
+Risk: ROAS often falls as a campaign spends more, because the easiest customers are reached first. Do not expect the extra budget to earn the same ROAS as the existing budget. Follow the approval rules in D6.",73,https://app.notion.com/p/444696ea068b819faf32e83e2fd48594,0.1,2026-12-28
+D3.4,D3,When to move budget,Playbook,Moving budget between audiences,"Retargeting reaches people who already know you, so it usually has higher ROAS. Prospecting reaches new people, so it usually has lower ROAS but helps you grow. Looking at ROAS alone will always favor Retargeting.
+
+If spend has moved toward Prospecting, first ask whether it was planned. If it was not, consider moving part of it back in small steps. Avoid cutting Prospecting to zero, because Retargeting depends on new visitors arriving. Risk: the Retargeting group is small, so too much budget there shows the same people the same ads and can cause fatigue (see D2).",96,https://app.notion.com/p/444696ea068b819faf32e83e2fd48594,0.1,2026-12-28
+D4.1,D4,How to run a simple test,Playbook,When to test instead of act,"If you aren't sure what caused a drop, run a test or collect more data before making a firm change. Test when:
+
+- Confidence in the cause is Low.
+- Two or more likely contributors changed at the same time.
+- Signals conflict, for example clicks are up but conversions are down.
+- The change would be costly or hard to undo.
+
+If the campaign has less than 14 days of data, wait for more data first.",77,https://app.notion.com/p/444696ea068b81a5b5fcf045f67f64db,0.1,2026-12-28
+D4.2,D4,How to run a simple test,Playbook,How to set up a test,"1. Write one question, such as ""Does a new image raise the click rate?""
+2. Change one thing only. Keep the audience, budget and dates the same for both versions.
+3. Choose one main metric before you start.
+4. Decide in advance what result would make you act.
+5. Run both versions at the same time, never one after the other.",61,https://app.notion.com/p/444696ea068b81a5b5fcf045f67f64db,0.1,2026-12-28
+D4.3,D4,How to run a simple test,Playbook,How long to run a test,"Run a test for at least 14 days, so it covers two full weeks and includes weekdays and weekends. Also wait until each version has about 100 conversions. This is a rule of thumb, not a guarantee.
+
+If a version has too few conversions after 28 days, stop and call the result unclear. Do not end a test early because one version is ahead in the first few days, as early leads often disappear.",74,https://app.notion.com/p/444696ea068b81a5b5fcf045f67f64db,0.1,2026-12-28
+D4.4,D4,How to run a simple test,Playbook,How to read the result,"- Clear winner: one version is better on the main metric by the amount you chose in advance. Consider using it.
+- No clear difference: keep the current version, and test a bigger change next.
+- Unclear: there was too little data. Say so, and do not pick a winner.
+
+Only a properly run test supports saying that a change caused a result. Without one, say ""likely contributor"".",68,https://app.notion.com/p/444696ea068b81a5b5fcf045f67f64db,0.1,2026-12-28
+D5.1,D5,Metric definitions,Reference,CTR (click rate),"CTR is clicks divided by impressions. It shows how often people who see an ad click on it. It shows ""n/a"" when there are no impressions, never 0.",28,https://app.notion.com/p/444696ea068b819fa283cd2cc08b9849,0.1,2026-12-28
+D5.2,D5,Metric definitions,Reference,CPC (cost per click),"CPC is spend divided by clicks. It shows the average price of one click. It shows ""n/a"" when there are no clicks.",22,https://app.notion.com/p/444696ea068b819fa283cd2cc08b9849,0.1,2026-12-28
+D5.3,D5,Metric definitions,Reference,CPA (cost per conversion),"CPA is spend divided by conversions. It shows the average cost of one conversion, such as a purchase or a lead. It shows ""n/a"" when there are no conversions.",29,https://app.notion.com/p/444696ea068b819fa283cd2cc08b9849,0.1,2026-12-28
+D5.4,D5,Metric definitions,Reference,ROAS (return on ad spend),"ROAS is attributed revenue divided by spend. A ROAS of 3 means that each $1 of spend brought in $3 of revenue. It shows ""n/a"" when spend is 0.
+
+If revenue is missing for some days, leave those days out of both revenue and spend. Counting missing revenue as 0 makes ROAS look lower than it is.",57,https://app.notion.com/p/444696ea068b819fa283cd2cc08b9849,0.1,2026-12-28
+D5.5,D5,Metric definitions,Reference,Settings used for every metric,"- Currency: USD
+- Timezone: America/Los_Angeles
+- Attribution window: 7-day click. A conversion counts if it happens within 7 days of the click.
+- Default comparison: the last 14 days against the 14 days before, with the same filters",39,https://app.notion.com/p/444696ea068b819fa283cd2cc08b9849,0.1,2026-12-28
+D6.1,D6,Budget and approval rules,Policy (synthetic),Budget increases,"- Up to 10%: allowed without approval.
+- Above 10% and up to 25%: needs the growth lead's approval.
+- Above 25% in one step: not allowed. Split it into smaller steps.
+
+The percentage is measured against the campaign's budget 14 days earlier, so several small increases count together.",49,https://app.notion.com/p/444696ea068b819cb101e7fc14b1ef63,0.1,2026-12-28
+D6.2,D6,Budget and approval rules,Policy (synthetic),Moving budget between campaigns or audiences,The same limits apply to the campaign or audience that receives the money. The total account budget must stay the same. Raising the total account budget always needs the growth lead's approval.,32,https://app.notion.com/p/444696ea068b819cb101e7fc14b1ef63,0.1,2026-12-28
+D6.3,D6,Budget and approval rules,Policy (synthetic),Other changes that need approval,"The growth lead must approve:
+
+- Pausing an ad or a campaign
+- Changing the audience of a running campaign
+
+Starting a test does not need approval if it stays within the campaign's current budget.",35,https://app.notion.com/p/444696ea068b819cb101e7fc14b1ef63,0.1,2026-12-28
+D6.4,D6,Budget and approval rules,Policy (synthetic),What the copilot may do,"The copilot is read-only. It can draft a recommendation, but a person approves it and makes the change. If a recommendation needs approval, the copilot says who must approve it. If it would break a limit, the copilot names the limit and does not present it as a firm action.",50,https://app.notion.com/p/444696ea068b819cb101e7fc14b1ef63,0.1,2026-12-28
