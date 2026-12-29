@@ -19,6 +19,8 @@ An AI copilot that explains why a marketing campaign's performance changed and s
 4. `check_answers.py` checks each answer: format, evidence, citations and no numbers typed by the AI.
 5. `streamlit_app.py` shows it all and records the user's decisions.
 
+`investigate.py` runs the full designed workflow from a typed question, including what happens when a step fails. The online app uses a simpler version, where you pick a campaign from a list. `test_workflow.py` has 26 checks for it, using saved answers and simulated AI failures rather than live AI.
+
 ## Results
 
 On a 10-question test, the search found the right section in its top 3 for all 8 questions the playbook covers. It correctly found nothing for 1 of the 2 it doesn't cover. This is a small test, and `run_test.py` reproduces it.

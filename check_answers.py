@@ -29,7 +29,8 @@ def check(name, c, facts, chunk_ids):
         need(x["driver_rank"] in drivers or (x["driver_rank"] == 0 and x["action_type"] == "get_more_data"), "driver link (0 = data problem)")
         need(x["driver_rank"] == 0 or x["confidence"] == drivers[x["driver_rank"]]["confidence"], "confidence copied from driver")
         need(x["confidence"] != "Low" or x["action_type"] in {"launch_test", "get_more_data"}, "low confidence needs a test or data")
-        need(x["guidance_ids"] and set(x["guidance_ids"]) <= set(c["retrieved"]) <= chunk_ids, f"cites a section that was not retrieved {x['guidance_ids']}")
+        need(set(x["guidance_ids"]) <= set(c["retrieved"]) <= chunk_ids, f"cites a section that was not retrieved {x['guidance_ids']}")
+        need(x["guidance_ids"] or not c["retrieved"], "no playbook source cited, although some were found")
     order = [(["High", "Medium", "Low"].index(x["impact"]), ["High", "Medium", "Low"].index(x["confidence"]), ["Low", "Medium", "High"].index(x["effort"])) for x in r["recommendations"]]
     need(order == sorted(order), "ranking order")
     for x in d["drivers"] + r["recommendations"]:
