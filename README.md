@@ -21,6 +21,8 @@ An AI copilot that explains why a marketing campaign's performance changed and s
 
 `investigate.py` runs the full designed workflow from a typed question, including what happens when a step fails. The online app uses a simpler version, where you pick a campaign from a list. `test_workflow.py` has 26 checks for it, using saved answers and simulated AI failures rather than live AI.
 
+`test_injection.py` tests safety: what happens if a playbook or campaign name hides bad instructions. The code blocks 11 of 12 planned cases but missed 6 of 6 new wordings, so the main protection is that no tool can change a campaign. `real_ai_trials.json` holds four real Claude answers to prompts with hidden instructions.
+
 ## Results
 
 On a 10-question test, the search found the right section in its top 3 for all 8 questions the playbook covers. It correctly found nothing for 1 of the 2 it doesn't cover. This is a small test, and `run_test.py` reproduces it.
